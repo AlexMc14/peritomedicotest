@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/peritomedicotest/precache-manifest.b20336d6a4ea49770c5094a9d41f1f0f.js"
+  "/peritomedicotest/precache-manifest.ac45c529831f5e5d3b7a0b1cd0409cd5.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "Informes-Medicos-Periciales"});
